@@ -20,8 +20,6 @@
 
 > [!NOTE]
 > 本仓库托管的是 **RWA-BTX 产品与使用文档站**（编译后的静态页面），产品介绍、功能清单、运营指南、常见问题、更新日志都在文档站里，**请直接访问 <https://bizzancodex.github.io/CoinExchange/zh/> 阅读**。
->
-> 完整源码（撮合引擎、管理后台、PC / H5、原生双端 App、自建节点）随「源码版 / FDE 版」交付，详见文档站的[价格套餐](https://bizzancodex.github.io/CoinExchange/zh/intro/pricing)。
 
 ## ✨ 能做什么
 
@@ -60,7 +58,6 @@
 | --- | --- |
 | 这是什么系统 | [产品介绍](https://bizzancodex.github.io/CoinExchange/zh/intro/what-is) |
 | 有哪些功能 | [能力总览](https://bizzancodex.github.io/CoinExchange/zh/intro/features) |
-| 怎么收费 | [价格套餐](https://bizzancodex.github.io/CoinExchange/zh/intro/pricing) |
 | 后台怎么用 | [运营使用指南](https://bizzancodex.github.io/CoinExchange/zh/guide/admin-login) |
 | 遇到问题 | [常见问题](https://bizzancodex.github.io/CoinExchange/zh/faq/) |
 | 最近更新了什么 | [更新日志](https://bizzancodex.github.io/CoinExchange/zh/changelog/) |
@@ -69,11 +66,11 @@
 
 - 📢 **Telegram 频道**：<https://t.me/bnbcode_channel> —— 产品更新动态第一时间获取，欢迎关注
 - 🤖 **申请测试站**：Telegram 机器人 [@BNBCODE_BOT](https://t.me/BNBCODE_BOT)，发送「申请测试站」即可获取测试地址与专属体验账号
-- 🧑‍💼 **人工客服**：[@usdtvps666](https://t.me/usdtvps666) —— 套餐咨询、报价、技术支持
+- 🧑‍💼 **人工客服**：[@usdtvps666](https://t.me/usdtvps666) —— 产品演示与技术支持
 - 🌐 **官网**：<https://www.bnbcode.com>
 
 > [!WARNING]
-> 本系统仅供在中国大陆以外地区合法合规运营，**严禁在中国大陆境内运营**。购买前请阅读[免责声明](https://bizzancodex.github.io/CoinExchange/zh/legal/disclaimer)。
+> 本系统仅供在中国大陆以外地区合法合规运营，**严禁在中国大陆境内运营**。使用前请阅读[免责声明](https://bizzancodex.github.io/CoinExchange/zh/legal/disclaimer)。
 
 **关键词**：BTC 交易所 ｜ ETH 交易所 ｜ 数字货币合约交易所 ｜ 秒合约 ｜ 永续合约 ｜ 代币化美股（xStocks）｜ 外汇 / 指数 / 期货交易平台 ｜ 撮合交易引擎 ｜ 原生双端 App ｜ Java + Vue
 
@@ -85,7 +82,7 @@
 
 This repository hosts the **compiled product & user documentation site**. Please read it at **<https://bizzancodex.github.io/CoinExchange/>**.
 
-- [Product Overview](https://bizzancodex.github.io/CoinExchange/intro/what-is) · [Features](https://bizzancodex.github.io/CoinExchange/intro/features) · [Pricing](https://bizzancodex.github.io/CoinExchange/intro/pricing) · [Operator Guide](https://bizzancodex.github.io/CoinExchange/guide/admin-login) · [FAQ](https://bizzancodex.github.io/CoinExchange/faq/) · [Changelog](https://bizzancodex.github.io/CoinExchange/changelog/)
+- [Product Overview](https://bizzancodex.github.io/CoinExchange/intro/what-is) · [Features](https://bizzancodex.github.io/CoinExchange/intro/features) · [Operator Guide](https://bizzancodex.github.io/CoinExchange/guide/admin-login) · [FAQ](https://bizzancodex.github.io/CoinExchange/faq/) · [Changelog](https://bizzancodex.github.io/CoinExchange/changelog/)
 - 📢 Product updates: Telegram channel <https://t.me/bnbcode_channel>
 - 🤖 Request a demo: [@BNBCODE_BOT](https://t.me/BNBCODE_BOT) · 🧑‍💼 Support: [@usdtvps666](https://t.me/usdtvps666) · 🌐 <https://www.bnbcode.com>
 
